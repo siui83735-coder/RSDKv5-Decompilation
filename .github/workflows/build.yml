@@ -35,7 +35,7 @@ jobs:
       - name: Move artifacts
         run: |
           mkdir artifacts
-          mv ./bin/Windows/DX9/*.exe ./artifacts
+          mv ./bin/Windows/SDL2/*.exe ./artifacts
       - name: Upload artifacts
         uses: actions/upload-artifact@v1.0.0
         with:
@@ -65,7 +65,7 @@ jobs:
       - name: Move artifacts
         run: |
           mkdir artifacts
-          mv ./bin/Windows/DX9/*.exe ./artifacts
+          mv ./bin/Windows/SDL2/*.exe ./artifacts
       - name: Upload artifacts
         uses: actions/upload-artifact@v1.0.0
         with:
